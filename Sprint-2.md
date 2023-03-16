@@ -18,7 +18,9 @@ It was pretty difficult at first to get to work with a library without documenta
 I had some trouble experimenting with Maven and Gradle, now it seems ok though.
 I widely underestimated the time it would take me to actually implement this small part of the project. I will try to do better next week.
 
-## ???
+## Noé:
+I figured out that I misassigned my tasks and most of what I assigned to myself could be achieved through Louis' work. Together we found a technical solution that met our respective tasks, and mine was not well defined. 
+I couldn't do a second task because it turned out to be much longer than expected and I was a bit lost in what I had to do. I intend to define my workload better in the future.
 
 ## Louis as (Scrum Master)
 The stand-up meetings we did were suboptimal due to the day on which they took place. The first , on Monday, was too close to the previous Sprint and the one of next week, on Thursday, was too close to the end of the sprint. Wednesday seems to be the best day to have those meetings.
