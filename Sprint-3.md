@@ -2,7 +2,7 @@
 
 ## Baptiste: 
 
-## Stefan: 
+## Stefan (Scrum Master): 
 
 ## Christopher:
 
@@ -10,5 +10,4 @@
 
 ## Noé:
 
-## Stefan as (Scrum Master)
-
+## Overall team
