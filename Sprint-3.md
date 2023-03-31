@@ -7,6 +7,10 @@ I managed to implement all my tasks this week, including some clean-up work afte
 However, I also needed to finish my task from last sprint, which took up more time than expected, and made planning my work ahead a little more difficult. 
 
 ## Christopher:
+During the last sprint, I refactored, fixed, and merged the recording fragment. Afterwards, I tackled some smaller tasks such as creating an app adaptive icon, improving the readme, and adding flow to the app's navigation drawer by connecting login with the menu. This week, I focused on adding functionality to the sharing fragment and writing corresponding tests.
+One of the biggest challenges I encountered this week was with merging changes. I had difficulty accepting both changes to resolve conflicts in Android Studio, even when there wasn't a real conflict. To resolve this, I plan on exploring third-party tools to streamline the process and save time in the future. Additionally, I struggled with permissions for URIs and FileProviders, but managed to get file sharing working on Cirrus CI after making some compromises in the implementation.
+I underestimated the time it would take to complete non-programming tasks, such as learning about app icons, merging and resolving conflicts, and testing frameworks for URIs and FileProviders. As a result, I spent several extra hours on these tasks. Although my time estimates for coding, testing, and debugging were accurate, I need to account for contingencies in the future to avoid overspending time on unexpected challenges.
+Overall, I'm looking forward to finding more efficient methods for merging and resolving conflicts, and continuing to learn and grow as a developer. 
 
 ## Louis:
 
