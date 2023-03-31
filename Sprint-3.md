@@ -13,7 +13,8 @@ I underestimated the time it would take to complete non-programming tasks, such 
 Overall, I'm looking forward to finding more efficient methods for merging and resolving conflicts, and continuing to learn and grow as a developer. 
 
 ## Louis:
-
+I implemented the displaying activity. I wasn't too aware of how JetpackCompose worked at first so I didn't understand directly that it was not really compatible with the side-effects the library relies on.
+Other than that, I took some time finding how to use a local file (present on my PC directly) for tests, having to pass by the assets file and using the asset manager, but it is done now.
 ## Noé:
 I implemented an interface between the storage on the phone and the application. For now, the files are stored in the external memory. I also created a fragment to display the stored files, and give the user the possibility to delete them. The difficulty now is to find a way to correctly deal with the permission requests, which could be a task for the next sprint.
 
