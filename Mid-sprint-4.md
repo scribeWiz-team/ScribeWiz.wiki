@@ -1,6 +1,7 @@
 # Summary for mid-sprint 4
 
-## Baptiste: 
+## Baptiste:
+Despite the various midterms for other classes, I managed to implement a basic musicxml builder.
 
 ## Stefan: 
 This week was expectedly tough because of other classes having exams and extra-curricular matters requiring my time. Therefore, I wasn't able to do much programming towards my tasks. However, I plan to work during the upcoming holiday instead, and have planned out my time accordingly.
