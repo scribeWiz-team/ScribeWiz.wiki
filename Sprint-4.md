@@ -1,4 +1,4 @@
-# Summary for mid-sprint 4
+# Summary for sprint 4
 
 ## Baptiste:
 
