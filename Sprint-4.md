@@ -11,7 +11,7 @@ I lost many hours this sprint trying to find solutions to tasks that would be mu
 In this week's scrum sprint, I focused on enhancing the audio recording capabilities by converting the Media Recorder to an Audio Recorder, streamlining signal processing in the process. Additionally, I developed and tested a new helper function to enable precise editing of single notes within musicxml files. Due to unforeseen challenges with the original task, I decided to address the editing issues that Stefan had faced. By starting with a generic, yet effective function for simple editing, I laid the groundwork for a more comprehensive editor, which will be implemented in the upcoming sprint.
 
 ## Louis:
-Not too much problems on my part during this sprint since I only had to link what I already had implemented.
+I linked the library to the notes displayer, so now saved music file can be displayed. Not too much problems on my part during this sprint since I only had to link what I already had implemented, so I already understood the interface of the music displayer.
 I had to do some research for adding some tests to the commit I made last week.
 
 ## Noé (Scrum Master):
