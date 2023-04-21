@@ -7,6 +7,7 @@ I faced serious problems during this sprint, having assigned myself a task that 
 I lost many hours this sprint trying to find solutions to tasks that would be much more difficult to implement than expected, and thus had to work until the very last minute. 
 
 ## Christopher:
+In this week's scrum sprint, I focused on enhancing the audio recording capabilities by converting the Media Recorder to an Audio Recorder, streamlining signal processing in the process. Additionally, I developed and tested a new helper function to enable precise editing of single notes within musicxml files. Due to unforeseen challenges with the original task, I decided to address the editing issues that Stefan had faced. By starting with a generic, yet effective function for simple editing, I laid the groundwork for a more comprehensive editor, which will be implemented in the upcoming sprint.
 
 ## Louis:
 
