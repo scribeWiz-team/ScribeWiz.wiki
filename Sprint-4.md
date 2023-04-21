@@ -15,5 +15,5 @@ I created a class in order to manage permissions request more easily and clean a
 As the permission testing seems to be not fully coverable, we decided to merge it anyway and improve coverage of the others part of the project.
 
 ## Overall team
-We got a lot of problem trying to find ways to implement the features we want. There seems to be not enough libraries to manipulate our format of music files. The pipeline of registering sounds, creating notes from that and display is almost here and we are confident in the fact that things will connect well. However, editing music directly from the music score seems impossible, so we are trying to find how to let the user modifying the music in another way. 
-Besides that, the midterm period slow down a bit the productivity of the team.
+We had a lot of problems when trying to find ways to implement the features we want. There seem to not be enough libraries to manipulate our format of music files. The pipeline of registering sounds, creating notes from that, and displaying the score is almost here and we are confident in the fact that things will connect well. However, editing music directly from the music score seems impossible, so we are trying to find other ways to let the user modify their compositions.
+It is to note that (expectedly) the midterm period slowed down a bit the productivity of the team.
