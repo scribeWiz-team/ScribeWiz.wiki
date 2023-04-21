@@ -1,6 +1,7 @@
 # Summary for sprint 4
 
 ## Baptiste:
+I made good progress on my tasks, I had to read some documentation about the musicxml file format and music theory. These steps took additional time, which I had not taken into account in my time estimate. I had no major blockers this print, but my task was longer than I expected (additional time to read documentation and unexpected features araising from my understanding of the documentation).
 
 ## Stefan: 
 I faced serious problems during this sprint, having assigned myself a task that I could not find an appropriate solution to despite hours of research, and starting another only to reach the same fate. Finally, I managed to implement some of the core functionality of our app in the form of the Firestore database and its interaction with user profiles and the friends list.
