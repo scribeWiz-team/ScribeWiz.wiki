@@ -3,6 +3,8 @@
 ## Baptiste:
 
 ## Stefan: 
+I faced serious problems during this sprint, having assigned myself a task that I could not find an appropriate solution to despite hours of research, and starting another only to reach the same fate. Finally, I managed to implement some of the core functionality of our app in the form of the Firestore database and its interaction with user profiles and the friends list.
+I lost many hours this sprint trying to find solutions to tasks that would be much more difficult to implement than expected, and thus had to work until the very last minute. 
 
 ## Christopher:
 
