@@ -14,6 +14,8 @@ Next, I attempted to incorporate an edit note function within the library fragme
 The process of writing and fixing tests took longer than expected, consuming approximately 5 hours of my time. In total, I spent about 10 hours working on the editor this week. Although I had hoped to complete the task within this timeframe, I faced unforeseen complexities and knowledge gaps that slowed my progress.
 
 ## Louis:
+This sprint I had to get a better understanding of how JetPack Compose since I didn't really work with it before (more than just implementing an action while clicking). I also had to manage the UI testing for waiting a bit (without using a Thread.sleep() ...) and had to learn a bit more about how threads were used in espresso. Overall it went fine.
+I also began to work on implementing a button to mute the music playing while displaying the sheet in the NotesDisplayed part. However the library for rendering we're using doesn't accept parameters modification while running, so more investigation will have to be done.
 
 
 ## Noé:
