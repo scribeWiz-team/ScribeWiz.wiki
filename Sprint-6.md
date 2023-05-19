@@ -7,9 +7,14 @@
 
 ## Christopher (Scrum Master):
 
+
+
 ## Louis:
 
 ## Noé: 
-The sprint went well for me, with only one problem which was about a dependency issue that was not caused by a member of the team apparently and get fixed without intervention. As it impacted the compose testing, it let me test my part without issue. The database side for manipulating users, music notes, challenges and submission is now implemented.
+
 
 ## Overall team
+This has been a challenging yet rewarding sprint for our team. We are proud to have completed the overall structure of the app, reaching a significant milestone of developing a Minimum Viable Product (MVP). This MVP allows users to record, edit, and share their music transcriptions, thus marking a crucial step in our progress.
+
+Moreover, we've made considerable strides in our challenge implementation. The database components associated with the challenges have been successfully completed, and the individual User Interface (UI) components are in good shape. While each component is functionally sound on its own, they require some additional integration work to create a seamless flow, ensuring the entire challenge feature is operative. We are optimistic that with a bit more fine-tuning, the integrated challenge system will be fully operational.
