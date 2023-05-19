@@ -1,15 +1,15 @@
-Summary for sprint 6
-Baptiste:
+# Summary for sprint 6
 
-Stefan:
+## Baptiste:
 
-
-Christopher: (Scrum Master):
+## Stefan: 
 
 
-Louis:
+## Christopher (Scrum Master):
+
+## Louis:
+
+## Noé: 
 
 
-Noé:
-
-Overall team
+## Overall team
