@@ -15,7 +15,8 @@ As I awaited the completion of the database and framework for the challenge UI, 
 Following my work on the editor, I proceeded to develop the activity that presents the list of song submissions from each challenge. This was possible as the database and some parts of the challenge's UI had been completed by the rest of the team. Unfortunately, we encountered difficulties merging our individual implementations due to some core UI branches being finalized too late in the sprint for us to have sufficient time to integrate our work.
 
 ## Louis:
-
+The most difficult part this sprint for me was to coordinate the different advancements of other team members since I had to implement the UI and internal logic of the app that was then using the different models to send data to the library.
+Also at the end, since I had to make different assumptions on different about others implementations (even after some agreements together), the merge process was quite long.
 ## Noé: 
 
 
